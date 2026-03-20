@@ -11,7 +11,7 @@ public record Order(
 	Long id,
 	
 	@NotEmpty(message = "PRODUCTS_EMPTY")
-	List<Long> products,
+	List<OrderItem> items,
 	
 	@NotNull(message = "PRICE_EMPTY")
 	@Min(value = 0, message = "PRICE_NEGATIVE")

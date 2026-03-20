@@ -16,7 +16,7 @@ public class MemoryOrderRepository implements IOrderRepository {
 	@Override
 	public Order save(Order order) {
 		Long orderID = MemoryDB.orderID++;
-		Order newOrder = new Order(orderID, order.products(), order.total());
+		Order newOrder = new Order(orderID, order.items(), order.total());
 		
 		MemoryDB.orders.put(orderID, newOrder);
 		return newOrder;
